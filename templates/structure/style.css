@@ -1,0 +1,35 @@
+.main-layout {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  column-gap: 20px;
+}
+
+.navigation {
+  height: 40px;
+  display: flex;
+  border-bottom: 0.8px solid oklch(0.928 0.006 264.531);
+}
+
+.navigation__menu ul {
+  display: flex;
+  flex-direction: row;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.right-sidebar-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  column-gap: 20px;
+}
+
+.right-sidebar ul {
+  border-left: 1.6px solid oklch(0.928 0.006 264.531);
+}
+
+.left-sidebar {
+  height: 100vh;
+  border-right: 0.8px solid oklch(0.928 0.006 264.531);
+}

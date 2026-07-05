@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>how to structure the index.html</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="navigation">
+      <div class="navigation__logo">
+        <a href="#">
+            logo
+            <img class="logo__image"/>
+        </a>
+      </div>
+      <nav class="navigation__menu">
+        <ul>
+          <li><a href="#"> index</a></li>
+          <li>
+            <a href="#"> page2 </a>
+          </li>
+
+          <li><a href="#"> page3 </a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="main-layout">
+      <aside>
+        <nav class="left-sidebar">
+          <ul>
+            <li>folder1</li>
+            <li>folder2</li>
+            <li>
+              folder3
+              <ul>
+                <li>item1</li>
+                <li>item2</li>
+                <li>item3</li>
+              </ul>
+            </li>
+            <li>folder4</li>
+            <li>folder5</li>
+            <li>
+              folder6
+              <ul>
+                <li>item1</li>
+                <li>item2</li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+      <main class="right-sidebar-layout">
+        <article>
+          <h1>heading1</h1>
+          <p>This is a common article for test.</p>
+          <h2>heading2</h2>
+          <p2>In the heading2, we will know how to ...</p2>
+
+          <h2>heading3</h2>
+          <p>...aaa</p>
+        </article>
+        <aside class="right-sidebar">
+            <h2>article content</h2>
+            <ul>
+                <li>heading 1</li>
+                <li>heading 2</li>
+                <li>heading 3</li>
+            </ul>
+        </aside>
+        <footer></footer>
+      </main>
+    </div>
+  </body>
+</html>
