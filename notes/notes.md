@@ -45,7 +45,7 @@ Internal links and external links
 ```
 
 Document fragments
-id的一种使用方式
+id attribute的一种使用方式
 ```html
 <h2 id="mailing_address">Mailing address</h2>
 <p>
@@ -53,3 +53,44 @@ id的一种使用方式
   <a href="contacts.html#mailing_address">mailing address</a>.
 </p>
 ```
+在下载链接时可以使用download attribute
+```html
+<a
+  href="https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang=zh-CN"
+  download="firefox-latest-64bit-installer.exe">
+  下载最新的 Firefox 中文版 - Windows（64 位）
+</a>
+```
+
+Creating a navigation menu
+
+## img
+```html
+<img
+  src="images/dinosaur.jpg"
+  alt="The head and torso of a dinosaur skeleton;
+          it has a large head with long sharp teeth" />
+```
+
+alt的功能 Why the image is there?
+
+- Decoration CSS background image
+- Content: brief alt text or `alt=""`
+- Link: accessible link text?
+- Text: You should not put your text into images
+
+
+set width and height
+
+resizing images: use CSS
+
+### image全面的用法
+```html
+<img
+  src="https://raw.githubusercontent.com/mdn/learning-area/master/html/multimedia-and-embedding/images-in-html/dinosaur_small.jpg"
+  alt="The head and torso of a dinosaur skeleton; it has a large head with long sharp teeth"
+  width="200"
+  height="171"/>
+```
+
+# CSS
